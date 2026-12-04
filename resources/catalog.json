@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "project": "pocketkv",
   "title": "PocketKV storage references",
-  "fetchedAt": "2026-12-03T03:06:48.349Z",
-  "attemptedAt": "2026-12-03T03:06:32.927Z",
+  "fetchedAt": "2026-12-04T04:47:52.918Z",
+  "attemptedAt": "2026-12-04T04:47:38.420Z",
   "status": "live",
   "errors": [],
   "excludedSeeds": [],
@@ -29,20 +29,20 @@
         "database",
         "storage-engine"
       ],
-      "stars": 32379,
-      "forks": 7052,
-      "pushedAt": "2026-12-03T00:24:37.000Z",
+      "stars": 32388,
+      "forks": 7056,
+      "pushedAt": "2026-12-04T02:19:47.000Z",
       "license": "GPL-2.0",
       "category": "storage",
       "sourceQuery": "repo:meta/rocksdb",
-      "fetchedAt": "2026-12-03T03:06:39.222Z",
+      "fetchedAt": "2026-12-04T04:47:44.335Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "repo:meta/rocksdb"
       ],
       "score": 62.55,
-      "reason": "Storage engines resource; 32379 GitHub stars."
+      "reason": "Storage engines resource; 32388 GitHub stars."
     },
     {
       "id": 23405758,
@@ -50,20 +50,20 @@
       "url": "https://github.com/google/leveldb",
       "description": "LevelDB is a fast key-value storage library written at Google that provides an ordered mapping from string keys to string values.",
       "topics": [],
-      "stars": 39594,
-      "forks": 8249,
+      "stars": 39595,
+      "forks": 8248,
       "pushedAt": "2026-11-12T20:07:07.000Z",
       "license": "BSD-3-Clause",
       "category": "storage",
       "sourceQuery": "repo:google/leveldb",
-      "fetchedAt": "2026-12-03T03:06:36.811Z",
+      "fetchedAt": "2026-12-04T04:47:41.970Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "repo:google/leveldb"
       ],
-      "score": 62.46,
-      "reason": "Storage engines resource; 39594 GitHub stars."
+      "score": 62.44,
+      "reason": "Storage engines resource; 39595 GitHub stars."
     },
     {
       "id": 581630327,
@@ -80,20 +80,20 @@
         "storage",
         "tutorial"
       ],
-      "stars": 4226,
-      "forks": 665,
+      "stars": 4228,
+      "forks": 666,
       "pushedAt": "2026-11-24T08:27:30.000Z",
       "license": "Apache-2.0",
       "category": "storage",
       "sourceQuery": "topic:key-value-store",
-      "fetchedAt": "2026-12-03T03:06:34.408Z",
+      "fetchedAt": "2026-12-04T04:47:39.569Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:key-value-store"
       ],
-      "score": 57.9,
-      "reason": "Storage engines resource; 4226 GitHub stars."
+      "score": 57.87,
+      "reason": "Storage engines resource; 4228 GitHub stars."
     },
     {
       "id": 719588139,
@@ -122,20 +122,20 @@
         "rust-lang",
         "storage-engine"
       ],
-      "stars": 2465,
+      "stars": 2468,
       "forks": 149,
       "pushedAt": "2026-11-29T21:49:13.000Z",
       "license": "Apache-2.0",
       "category": "storage",
       "sourceQuery": "topic:key-value-store",
-      "fetchedAt": "2026-12-03T03:06:34.408Z",
+      "fetchedAt": "2026-12-04T04:47:39.569Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:key-value-store"
       ],
-      "score": 56.87,
-      "reason": "Storage engines resource; 2465 GitHub stars."
+      "score": 56.85,
+      "reason": "Storage engines resource; 2468 GitHub stars."
     },
     {
       "id": 31040213,
@@ -158,13 +158,13 @@
       "license": "Apache-2.0",
       "category": "storage",
       "sourceQuery": "topic:key-value-store",
-      "fetchedAt": "2026-12-03T03:06:34.408Z",
+      "fetchedAt": "2026-12-04T04:47:39.569Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:key-value-store"
       ],
-      "score": 56.59,
+      "score": 56.57,
       "reason": "Storage engines resource; 3988 GitHub stars."
     },
     {
@@ -182,20 +182,20 @@
         "storage-engine",
         "valkey"
       ],
-      "stars": 10776,
+      "stars": 10778,
       "forks": 1399,
       "pushedAt": "2026-04-23T01:00:36.000Z",
       "license": null,
       "category": "storage",
       "sourceQuery": "topic:key-value-store",
-      "fetchedAt": "2026-12-03T03:06:34.408Z",
+      "fetchedAt": "2026-12-04T04:47:39.569Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:key-value-store"
       ],
-      "score": 56.36,
-      "reason": "Storage engines resource; 10776 GitHub stars."
+      "score": 56.35,
+      "reason": "Storage engines resource; 10778 GitHub stars."
     },
     {
       "id": 1050944,
@@ -215,18 +215,18 @@
         "vector-database"
       ],
       "stars": 1367,
-      "forks": 668,
-      "pushedAt": "2026-12-02T21:34:27.000Z",
+      "forks": 669,
+      "pushedAt": "2026-12-04T03:34:35.000Z",
       "license": "Apache-2.0",
       "category": "storage",
       "sourceQuery": "topic:key-value-store",
-      "fetchedAt": "2026-12-03T03:06:34.408Z",
+      "fetchedAt": "2026-12-04T04:47:39.569Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:key-value-store"
       ],
-      "score": 55.67,
+      "score": 55.68,
       "reason": "Storage engines resource; 1367 GitHub stars."
     },
     {
@@ -249,13 +249,13 @@
       "license": null,
       "category": "storage",
       "sourceQuery": "topic:key-value-store",
-      "fetchedAt": "2026-12-03T03:06:34.408Z",
+      "fetchedAt": "2026-12-04T04:47:39.569Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:key-value-store"
       ],
-      "score": 54.17,
+      "score": 54.14,
       "reason": "Storage engines resource; 686 GitHub stars."
     },
     {
@@ -285,20 +285,20 @@
         "spdk",
         "vector-search"
       ],
-      "stars": 654,
-      "forks": 36,
+      "stars": 655,
+      "forks": 37,
       "pushedAt": "2026-12-01T23:24:49.000Z",
       "license": "Apache-2.0",
       "category": "storage",
       "sourceQuery": "topic:key-value-store",
-      "fetchedAt": "2026-12-03T03:06:34.408Z",
+      "fetchedAt": "2026-12-04T04:47:39.569Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:key-value-store"
       ],
-      "score": 54.05,
-      "reason": "Storage engines resource; 654 GitHub stars."
+      "score": 54.02,
+      "reason": "Storage engines resource; 655 GitHub stars."
     },
     {
       "id": 511139581,
@@ -333,13 +333,13 @@
       "license": "MIT",
       "category": "storage",
       "sourceQuery": "topic:key-value-store",
-      "fetchedAt": "2026-12-03T03:06:34.408Z",
+      "fetchedAt": "2026-12-04T04:47:39.569Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:key-value-store"
       ],
-      "score": 53.27,
+      "score": 53.24,
       "reason": "Storage engines resource; 513 GitHub stars."
     },
     {
@@ -366,7 +366,7 @@
       "license": "MIT",
       "category": "storage",
       "sourceQuery": "topic:key-value-store",
-      "fetchedAt": "2026-12-03T03:06:34.408Z",
+      "fetchedAt": "2026-12-04T04:47:39.569Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
@@ -408,13 +408,13 @@
       "license": "MPL-2.0",
       "category": "storage",
       "sourceQuery": "topic:key-value-store",
-      "fetchedAt": "2026-12-03T03:06:34.408Z",
+      "fetchedAt": "2026-12-04T04:47:39.569Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:key-value-store"
       ],
-      "score": 49.51,
+      "score": 49.5,
       "reason": "Storage engines resource; 829 GitHub stars."
     },
     {
@@ -444,20 +444,20 @@
         "vector-databases",
         "vector-search"
       ],
-      "stars": 77927,
+      "stars": 77945,
       "forks": 24987,
-      "pushedAt": "2026-12-02T11:48:44.000Z",
+      "pushedAt": "2026-12-03T12:45:40.000Z",
       "license": null,
       "category": "databases",
       "sourceQuery": "repo:redis/redis",
-      "fetchedAt": "2026-12-03T03:06:48.349Z",
+      "fetchedAt": "2026-12-04T04:47:52.918Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "repo:redis/redis"
       ],
       "score": 74.44,
-      "reason": "Database internals resource; 77927 GitHub stars."
+      "reason": "Database internals resource; 77945 GitHub stars."
     },
     {
       "id": 19816070,
@@ -481,20 +481,20 @@
         "storage-engine",
         "vector-database"
       ],
-      "stars": 8691,
+      "stars": 8701,
       "forks": 2251,
-      "pushedAt": "2026-12-03T02:14:22.000Z",
+      "pushedAt": "2026-12-04T04:46:00.000Z",
       "license": "GPL-2.0",
       "category": "databases",
       "sourceQuery": "topic:database language:C++",
-      "fetchedAt": "2026-12-03T03:06:43.517Z",
+      "fetchedAt": "2026-12-04T04:47:48.193Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:database language:C++"
       ],
-      "score": 69.69,
-      "reason": "Database internals resource; 8691 GitHub stars."
+      "score": 69.7,
+      "reason": "Database internals resource; 8701 GitHub stars."
     },
     {
       "id": 54005538,
@@ -511,20 +511,20 @@
         "relational-databases",
         "sql"
       ],
-      "stars": 1487,
-      "forks": 283,
-      "pushedAt": "2026-12-03T00:59:25.000Z",
+      "stars": 1488,
+      "forks": 284,
+      "pushedAt": "2026-12-04T01:01:07.000Z",
       "license": null,
       "category": "databases",
       "sourceQuery": "topic:database language:C++",
-      "fetchedAt": "2026-12-03T03:06:43.517Z",
+      "fetchedAt": "2026-12-04T04:47:48.193Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:database language:C++"
       ],
       "score": 65.86,
-      "reason": "Database internals resource; 1487 GitHub stars."
+      "reason": "Database internals resource; 1488 GitHub stars."
     },
     {
       "id": 54189815,
@@ -549,13 +549,13 @@
       "license": "MIT",
       "category": "databases",
       "sourceQuery": "topic:database language:C++",
-      "fetchedAt": "2026-12-03T03:06:43.517Z",
+      "fetchedAt": "2026-12-04T04:47:48.193Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:database language:C++"
       ],
-      "score": 64.06,
+      "score": 64.03,
       "reason": "Database internals resource; 658 GitHub stars."
     },
     {
@@ -582,20 +582,20 @@
         "self-hosted",
         "sql"
       ],
-      "stars": 51319,
-      "forks": 9362,
-      "pushedAt": "2026-12-03T03:01:53.000Z",
+      "stars": 51344,
+      "forks": 9366,
+      "pushedAt": "2026-12-04T04:47:45.000Z",
       "license": "Apache-2.0",
       "category": "databases",
       "sourceQuery": "topic:database language:C++",
-      "fetchedAt": "2026-12-03T03:06:43.517Z",
+      "fetchedAt": "2026-12-04T04:47:48.193Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:database language:C++"
       ],
       "score": 53.55,
-      "reason": "Database internals resource; 51319 GitHub stars."
+      "reason": "Database internals resource; 51344 GitHub stars."
     },
     {
       "id": 138754790,
@@ -609,13 +609,13 @@
         "olap",
         "sql"
       ],
-      "stars": 43646,
-      "forks": 4240,
-      "pushedAt": "2026-12-03T00:05:42.000Z",
+      "stars": 43707,
+      "forks": 4249,
+      "pushedAt": "2026-12-04T00:47:21.000Z",
       "license": "MIT",
       "category": "databases",
       "sourceQuery": "repo:duckdb/duckdb",
-      "fetchedAt": "2026-12-03T03:06:45.907Z",
+      "fetchedAt": "2026-12-04T04:47:50.516Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
@@ -623,7 +623,7 @@
         "repo:duckdb/duckdb"
       ],
       "score": 53.2,
-      "reason": "Database internals resource; 43646 GitHub stars."
+      "reason": "Database internals resource; 43707 GitHub stars."
     },
     {
       "id": 6934395,
@@ -634,20 +634,20 @@
         "database",
         "storage-engine"
       ],
-      "stars": 32379,
-      "forks": 7052,
-      "pushedAt": "2026-12-03T00:24:37.000Z",
+      "stars": 32388,
+      "forks": 7056,
+      "pushedAt": "2026-12-04T02:19:47.000Z",
       "license": "GPL-2.0",
       "category": "databases",
       "sourceQuery": "topic:database language:C++",
-      "fetchedAt": "2026-12-03T03:06:43.517Z",
+      "fetchedAt": "2026-12-04T04:47:48.193Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:database language:C++"
       ],
       "score": 52.55,
-      "reason": "Database internals resource; 32379 GitHub stars."
+      "reason": "Database internals resource; 32388 GitHub stars."
     },
     {
       "id": 437245741,
@@ -671,20 +671,20 @@
         "valkey",
         "vector-search"
       ],
-      "stars": 31997,
-      "forks": 1302,
-      "pushedAt": "2026-12-02T22:09:16.000Z",
+      "stars": 32010,
+      "forks": 1304,
+      "pushedAt": "2026-12-03T19:01:42.000Z",
       "license": null,
       "category": "databases",
       "sourceQuery": "topic:database language:C++",
-      "fetchedAt": "2026-12-03T03:06:43.517Z",
+      "fetchedAt": "2026-12-04T04:47:48.193Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:database language:C++"
       ],
       "score": 52.52,
-      "reason": "Database internals resource; 31997 GitHub stars."
+      "reason": "Database internals resource; 32010 GitHub stars."
     },
     {
       "id": 108110,
@@ -697,20 +697,20 @@
         "mongodb",
         "nosql"
       ],
-      "stars": 28806,
+      "stars": 28812,
       "forks": 5861,
-      "pushedAt": "2026-12-03T00:14:22.000Z",
+      "pushedAt": "2026-12-03T22:55:34.000Z",
       "license": null,
       "category": "databases",
       "sourceQuery": "topic:database language:C++",
-      "fetchedAt": "2026-12-03T03:06:43.517Z",
+      "fetchedAt": "2026-12-04T04:47:48.193Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:database language:C++"
       ],
       "score": 52.29,
-      "reason": "Database internals resource; 28806 GitHub stars."
+      "reason": "Database internals resource; 28812 GitHub stars."
     },
     {
       "id": 19416551,
@@ -726,20 +726,20 @@
         "sqlite",
         "sqlitebrowser"
       ],
-      "stars": 24859,
-      "forks": 2388,
+      "stars": 24868,
+      "forks": 2387,
       "pushedAt": "2026-12-02T00:19:18.000Z",
       "license": null,
       "category": "databases",
       "sourceQuery": "topic:database language:C++",
-      "fetchedAt": "2026-12-03T03:06:43.517Z",
+      "fetchedAt": "2026-12-04T04:47:48.193Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:database language:C++"
       ],
-      "score": 51.95,
-      "reason": "Database internals resource; 24859 GitHub stars."
+      "score": 51.92,
+      "reason": "Database internals resource; 24868 GitHub stars."
     },
     {
       "id": 120887835,
@@ -761,20 +761,20 @@
         "operating-system",
         "stl"
       ],
-      "stars": 38347,
-      "forks": 8051,
+      "stars": 38349,
+      "forks": 8050,
       "pushedAt": "2026-09-17T07:18:55.000Z",
       "license": null,
       "category": "databases",
       "sourceQuery": "topic:database language:C++",
-      "fetchedAt": "2026-12-03T03:06:43.517Z",
+      "fetchedAt": "2026-12-04T04:47:48.193Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:database language:C++"
       ],
-      "score": 51.18,
-      "reason": "Database internals resource; 38347 GitHub stars."
+      "score": 51.16,
+      "reason": "Database internals resource; 38349 GitHub stars."
     },
     {
       "id": 28449431,
@@ -790,20 +790,20 @@
         "scylla",
         "seastar"
       ],
-      "stars": 15866,
+      "stars": 15865,
       "forks": 1539,
-      "pushedAt": "2026-12-03T02:13:20.000Z",
+      "pushedAt": "2026-12-04T04:46:41.000Z",
       "license": null,
       "category": "databases",
       "sourceQuery": "topic:database language:C++",
-      "fetchedAt": "2026-12-03T03:06:43.517Z",
+      "fetchedAt": "2026-12-04T04:47:48.193Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:database language:C++"
       ],
       "score": 51,
-      "reason": "Database internals resource; 15866 GitHub stars."
+      "reason": "Database internals resource; 15865 GitHub stars."
     }
   ]
 }
