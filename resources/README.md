@@ -23,11 +23,11 @@ Discovery searches public non-forked, non-archived repositories with at least 50
 
 Stars measure popularity, not correctness or suitability. No source code, README instructions or remote scripts are executed. Newly discovered entries are links and normalized metadata; they do not automatically enter assessment, warning, or training data. Application-content imports must use a dedicated adapter with source, format, rights and validation appropriate to that data.
 
-The refresh job uses rate-limit cooldowns and conditional requests when its local sidecar exists. Hosted Actions runners start without that ignored sidecar, so daily CI fetches bounded fresh metadata; API serving always uses the public snapshot. Failed or incomplete sources preserve their last good entries with stale/error information. A cold start can provide clearly marked curated links with unknown star counts. Public snapshots omit the transport cache, stored in ignored `catalog.json.cache.json`. The API checks time-based freshness; the resource explorer labels the published snapshot and shows observation dates rather than describing historical metadata as a live feed.
+The refresh command uses rate-limit cooldowns and conditional requests when its local sidecar exists. Failed or incomplete sources preserve their last good entries with stale/error information. A cold start can provide clearly marked curated links with unknown star counts. Public snapshots omit the transport cache, stored in ignored `catalog.json.cache.json`. The API checks time-based freshness; the resource explorer labels the published snapshot and shows observation dates rather than describing historical metadata as a live feed.
 
-## Automated updates
+## Catalog validation and manual updates
 
-`.github/workflows/resources.yml` tests changes and, after it reaches the default branch, refreshes once daily or through **Run workflow**. A usable validated refresh commits only the public snapshot (and the native bundle copy in Forge for Mac). Partial refreshes publish validated last-good entries with stale/error information and a workflow warning. Fatal refresh or validation errors stop before committing; branch protections can also prevent the bot push. The workflow has read-only permissions for tests and grants content-write permission only to the refresh job.
+`.github/workflows/resources.yml` runs read-only validation on pushes and pull requests; scheduled GitHub Action auto-commits are disabled. To update `resources/catalog.json` manually, run the `refresh` command above and review the diff before committing.
 
 A catalog update in GitHub does not by itself publish every hosted app: use that repository's existing deployment procedure. Static sites consume the checked-in snapshot during their build, while the optional API reads the on-disk snapshot. No GitHub credential goes into a browser build.
 
